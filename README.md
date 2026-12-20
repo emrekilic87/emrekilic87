@@ -16,7 +16,3 @@ I am a Frontend Developer.
 - Website - [mehmetemrekilic.com](https://www.mehmetemrekilic.com) 
 - LinkedIn - [Emre Kılıç](http://www.linkedin.com/in/emrekilic)
 - Twitter - [@emrekilic87](http://twitter.com/emrekilic87)
-- Superpeer - [emrekilic](https://superpeer.com/emrekilic)
-
-
-![visitors](https://visitor-badge.glitch.me/badge?page_id=emrekilic87/emrekilic87)
